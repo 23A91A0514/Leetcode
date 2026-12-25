@@ -169,6 +169,7 @@
 | [0523-continuous-subarray-sum](https://github.com/23A91A0514/Leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0598-range-addition-ii](https://github.com/23A91A0514/Leetcode/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/23A91A0514/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/23A91A0514/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/23A91A0514/Leetcode/tree/master/0728-self-dividing-numbers) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/23A91A0514/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1025-divisor-game](https://github.com/23A91A0514/Leetcode/tree/master/1025-divisor-game) |
@@ -439,6 +440,7 @@
 | [0461-hamming-distance](https://github.com/23A91A0514/Leetcode/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/23A91A0514/Leetcode/tree/master/0476-number-complement) |
 | [0645-set-mismatch](https://github.com/23A91A0514/Leetcode/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/23A91A0514/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0868-binary-gap](https://github.com/23A91A0514/Leetcode/tree/master/0868-binary-gap) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/23A91A0514/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/23A91A0514/Leetcode/tree/master/1486-xor-operation-in-an-array) |
@@ -598,6 +600,7 @@
 | [0463-island-perimeter](https://github.com/23A91A0514/Leetcode/tree/master/0463-island-perimeter) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/23A91A0514/Leetcode/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/23A91A0514/Leetcode/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/23A91A0514/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/23A91A0514/Leetcode/tree/master/0733-flood-fill) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/23A91A0514/Leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/23A91A0514/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
@@ -628,6 +631,7 @@
 | [0226-invert-binary-tree](https://github.com/23A91A0514/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/23A91A0514/Leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/23A91A0514/Leetcode/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/23A91A0514/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/23A91A0514/Leetcode/tree/master/0733-flood-fill) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/23A91A0514/Leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/23A91A0514/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
