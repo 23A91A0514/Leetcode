@@ -73,6 +73,7 @@
 | [3612-process-string-with-special-operations-i](https://github.com/23A91A0514/Leetcode/tree/master/3612-process-string-with-special-operations-i) |
 | [3617-find-the-original-typed-string-i](https://github.com/23A91A0514/Leetcode/tree/master/3617-find-the-original-typed-string-i) |
 | [3838-weighted-word-mapping](https://github.com/23A91A0514/Leetcode/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/23A91A0514/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -199,6 +200,7 @@
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/23A91A0514/Leetcode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3830-find-closest-person](https://github.com/23A91A0514/Leetcode/tree/master/3830-find-closest-person) |
 | [3875-construct-uniform-parity-array-i](https://github.com/23A91A0514/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/23A91A0514/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -479,6 +481,7 @@
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/23A91A0514/Leetcode/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3612-process-string-with-special-operations-i](https://github.com/23A91A0514/Leetcode/tree/master/3612-process-string-with-special-operations-i) |
 | [3838-weighted-word-mapping](https://github.com/23A91A0514/Leetcode/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/23A91A0514/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
